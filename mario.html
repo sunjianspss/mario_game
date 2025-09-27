@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>超级马里奥游戏</title>
+    <link rel="stylesheet" href="mario.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="gameCanvas">
+            <div id="mario">
+            <div class="mario-hat"></div>
+            <div class="mario-eyes"></div>
+            <div class="mario-mustache"></div>
+        </div>
+            <div id="gameInfo">
+                <div class="score">得分: <span id="score">0</span></div>
+                <div class="lives">生命: <span id="lives">3</span></div>
+                <div class="coins">金币: <span id="coins">0</span></div>
+            </div>
+            <div id="startScreen">
+                <h1>超级马里奥</h1>
+                <button id="startBtn">开始游戏</button>
+                <div class="controls">
+                    <p>控制说明:</p>
+                    <p>A/D - 左右移动</p>
+                    <p>W - 跳跃</p>
+                    <p>空格 - 冲刺</p>
+                    <p>J - 攻击射击</p>
+                </div>
+            </div>
+            <div id="gameOverScreen" class="hidden">
+                <h1>游戏结束</h1>
+                <p>最终得分: <span id="finalScore">0</span></p>
+                <button id="restartBtn">重新开始</button>
+            </div>
+            <div id="levelCompleteScreen" class="hidden">
+                <h1>关卡完成</h1>
+                <p>当前得分: <span id="levelScore">0</span></p>
+                <button id="nextLevelBtn">下一关</button>
+            </div>
+        </div>
+    </div>
+    <script src="mario.js"></script>
+</body>
+</html>
